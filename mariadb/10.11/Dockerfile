@@ -1,7 +1,7 @@
 # TAGS: lts
 # VARIANT:
 # PLATFORMS: linux/amd64, linux/arm64/v8, linux/ppc64le, linux/s390x
-FROM --platform=$BUILDPLATFORM mariadb:10.11.19
+FROM --platform=$BUILDPLATFORM mariadb:10.11.20
 
 ENV DEBIAN_FRONTEND noninteractive
 
