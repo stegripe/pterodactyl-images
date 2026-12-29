@@ -1,7 +1,7 @@
 # TAGS: jod
 # VARIANT:
 # PLATFORMS: linux/amd64, linux/arm64/v8, linux/arm/v7
-FROM node:22.23.2-bullseye-slim
+FROM node:22.23.2-bookworm-slim
 
 ARG BUILDPLATFORM
 
