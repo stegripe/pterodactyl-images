@@ -1,7 +1,7 @@
 # TAGS: krypton, lts
 # VARIANT:
 # PLATFORMS: linux/amd64
-FROM node:24.20.0-bookworm-slim
+FROM node:24.24.0-bookworm-slim
 
 ARG BUILDPLATFORM
 
